@@ -1,0 +1,169 @@
+[
+  {
+    "Name": "Основной кошелек",
+    "Currency": "RUB",
+    "InitialBalance": 1500.00,
+    "Transactions": [
+      {
+        "Date": "2025-09-27",
+        "Amount": 1000.00,
+        "Type": 0,
+        "Description": "Зарплата"
+      },
+      {
+        "Date": "2025-09-28",
+        "Amount": 50.75,
+        "Type": 1,
+        "Description": "Покупка продуктов"
+      },
+      {
+        "Date": "2025-09-30",
+        "Amount": 120.00,
+        "Type": 1,
+        "Description": "Оплата интернета"
+      },
+      {
+        "Date": "2025-10-02",
+        "Amount": 200.00,
+        "Type": 0,
+        "Description": "Фриланс проект"
+      },
+      {
+        "Date": "2025-10-05",
+        "Amount": 70.00,
+        "Type": 1,
+        "Description": "Поход в кафе"
+      }
+    ]
+  },
+  {
+    "Name": "Доллары США",
+    "Currency": "USD",
+    "InitialBalance": 300.00,
+    "Transactions": [
+      {
+        "Date": "2025-09-17",
+        "Amount": 500.00,
+        "Type": 0,
+        "Description": "Подарок"
+      },
+      {
+        "Date": "2025-09-19",
+        "Amount": 100.00,
+        "Type": 1,
+        "Description": "Покупка техники"
+      },
+      {
+        "Date": "2025-09-22",
+        "Amount": 50.00,
+        "Type": 1,
+        "Description": "Покупка книг"
+      },
+      {
+        "Date": "2025-09-27",
+        "Amount": 200.00,
+        "Type": 0,
+        "Description": "Продажа акций"
+      }
+    ]
+  },
+  {
+    "Name": "Евро",
+    "Currency": "EUR",
+    "InitialBalance": 500.00,
+    "Transactions": [
+      {
+        "Date": "2025-08-27",
+        "Amount": 800.00,
+        "Type": 0,
+        "Description": "Оплата аренды"
+      },
+      {
+        "Date": "2025-09-01",
+        "Amount": 100.00,
+        "Type": 1,
+        "Description": "Ремонт квартиры"
+      },
+      {
+        "Date": "2025-09-06",
+        "Amount": 150.00,
+        "Type": 1,
+        "Description": "Путешествие"
+      },
+      {
+        "Date": "2025-09-11",
+        "Amount": 300.00,
+        "Type": 0,
+        "Description": "Продажа мебели"
+      }
+    ]
+  },
+  {
+    "Name": "Криптовалюта BTC",
+    "Currency": "BTC",
+    "InitialBalance": 0.05,
+    "Transactions": [
+      {
+        "Date": "2025-08-17",
+        "Amount": 0.01,
+        "Type": 0,
+        "Description": "Купля BTC"
+      },
+      {
+        "Date": "2025-08-22",
+        "Amount": 0.002,
+        "Type": 1,
+        "Description": "Перевод на кошелек"
+      },
+      {
+        "Date": "2025-08-27",
+        "Amount": 0.005,
+        "Type": 0,
+        "Description": "Вознаграждение майнинга"
+      },
+      {
+        "Date": "2025-09-16",
+        "Amount": 0.003,
+        "Type": 1,
+        "Description": "Покупка товаров"
+      }
+    ]
+  },
+  {
+    "Name": "Тревел кошелек",
+    "Currency": "CNY",
+    "InitialBalance": 2000.00,
+    "Transactions": [
+      {
+        "Date": "2025-07-29",
+        "Amount": 1500.00,
+        "Type": 0,
+        "Description": "Перевод с основного счета"
+      },
+      {
+        "Date": "2025-08-03",
+        "Amount": 300.00,
+        "Type": 1,
+        "Description": "Отель"
+      },
+      {
+        "Date": "2025-08-08",
+        "Amount": 120.00,
+        "Type": 1,
+        "Description": "Экскурсия"
+      },
+      {
+        "Date": "2025-08-13",
+        "Amount": 100.00,
+        "Type": 0,
+        "Description": "Возврат средств"
+      },
+      {
+        "Date": "2025-08-28",
+        "Amount": 200.00,
+        "Type": 1,
+        "Description": "Транспорт"
+      }
+    ]
+  }
+]

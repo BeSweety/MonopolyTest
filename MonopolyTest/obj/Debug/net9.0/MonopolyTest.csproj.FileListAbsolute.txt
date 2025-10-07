@@ -1,0 +1,14 @@
+C:\Users\Kirill\source\repos\MonopolyTest\MonopolyTest\obj\Debug\net9.0\MonopolyTest.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Kirill\source\repos\MonopolyTest\MonopolyTest\obj\Debug\net9.0\MonopolyTest.AssemblyInfoInputs.cache
+C:\Users\Kirill\source\repos\MonopolyTest\MonopolyTest\obj\Debug\net9.0\MonopolyTest.AssemblyInfo.cs
+C:\Users\Kirill\source\repos\MonopolyTest\MonopolyTest\obj\Debug\net9.0\MonopolyTest.csproj.CoreCompileInputs.cache
+C:\Users\Kirill\source\repos\MonopolyTest\MonopolyTest\bin\Debug\net9.0\MonopolyTest.exe
+C:\Users\Kirill\source\repos\MonopolyTest\MonopolyTest\bin\Debug\net9.0\MonopolyTest.deps.json
+C:\Users\Kirill\source\repos\MonopolyTest\MonopolyTest\bin\Debug\net9.0\MonopolyTest.runtimeconfig.json
+C:\Users\Kirill\source\repos\MonopolyTest\MonopolyTest\bin\Debug\net9.0\MonopolyTest.dll
+C:\Users\Kirill\source\repos\MonopolyTest\MonopolyTest\bin\Debug\net9.0\MonopolyTest.pdb
+C:\Users\Kirill\source\repos\MonopolyTest\MonopolyTest\obj\Debug\net9.0\MonopolyTest.dll
+C:\Users\Kirill\source\repos\MonopolyTest\MonopolyTest\obj\Debug\net9.0\refint\MonopolyTest.dll
+C:\Users\Kirill\source\repos\MonopolyTest\MonopolyTest\obj\Debug\net9.0\MonopolyTest.pdb
+C:\Users\Kirill\source\repos\MonopolyTest\MonopolyTest\obj\Debug\net9.0\MonopolyTest.genruntimeconfig.cache
+C:\Users\Kirill\source\repos\MonopolyTest\MonopolyTest\obj\Debug\net9.0\ref\MonopolyTest.dll
